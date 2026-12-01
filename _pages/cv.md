@@ -1,12 +1,25 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
-nav: false
-nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+nav: true
+nav_order: 1
 ---
+
+## Experience
+
+**Risk Consultant and Assistant Vice President**, Swiss Re
+
+**Quantitative Risk**, AIG
+
+**Data Scientist**, Lloyd's of London Syndicate 218 (STARR)
+
+## Education
+
+**Master of Research in Machine Learning and Big Data**, Imperial College London — Distinction; Bayforest Technologies Prize for best performance in machine learning.
+
+**BSc in Actuarial Science**, London School of Economics and Political Science
+
+## Research interests
+
+Statistical and computational methods for finance, insurance, and climate risk; machine learning for natural catastrophe risk modelling, climate damage attribution, and credit risk.
