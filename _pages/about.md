@@ -25,7 +25,7 @@ latest_posts:
   limit: 3
 ---
 
-I am Hassan Duffaydar, a Risk Consultant and Assistant Vice President at Swiss Re, with a background in statistics, machine learning, and quantitative risk. Originally from Mauritius, I am interested in applying statistical and computational methods to problems in finance, insurance, and climate risk.
+I am Hassan Duffaydar, a Risk Consultant at Swiss Re, with a background in statistics, machine learning, and quantitative risk. Originally from Mauritius, I am interested in applying statistical and computational methods to problems in finance, insurance, and climate risk.
 
 I hold a Master of Research in Machine Learning and Big Data from Imperial College London, where I graduated with distinction, and a BSc in Actuarial Science from the London School of Economics and Political Science. At Imperial, I received the Bayforest Technologies Prize for best performance in machine learning.
 
