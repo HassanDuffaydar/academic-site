@@ -6,13 +6,13 @@ subtitle: Risk Consultant, Assistant Vice President at Swiss Re
 
 profile:
   align: right
-  image: # Add your profile photo filename here after uploading it to assets/img/
+  image: hassan-duffaydar.jpg
   image_circular: false
   more_info: >
     <p>London, UK</p>
 
 selected_papers: false # Enable when your own selected publications are ready.
-social: true # Social links are configured separately in _data/socials.yml.
+social: false # Enable after your own links are configured in _data/socials.yml.
 
 announcements:
   enabled: false # Enable after adding your own updates to _news/.
@@ -34,3 +34,7 @@ My research has included using machine learning to map global asset exposure for
 Before joining Swiss Re, I worked in quantitative risk at AIG and as a data scientist at Lloyd's of London Syndicate 218 (STARR), applying statistical modelling and machine learning to insurance and financial risk.
 
 I welcome conversations about research, quantitative risk, and opportunities to collaborate.
+
+> “Give me a place to stand and a lever long enough, and I will move the world.”
+>
+> — Archimedes
