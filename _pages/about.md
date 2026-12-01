@@ -2,33 +2,35 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Risk Consultant, Assistant Vice President at Swiss Re
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image: # Add your profile photo filename here after uploading it to assets/img/
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>London, UK</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false # Enable when your own selected publications are ready.
+social: true # Social links are configured separately in _data/socials.yml.
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false # Enable after adding your own updates to _news/.
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false # Enable after adding your own blog posts.
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am Hassan Duffaydar, a Risk Consultant and Assistant Vice President at Swiss Re, with a background in statistics, machine learning, and quantitative risk. Originally from Mauritius, I am interested in applying statistical and computational methods to problems in finance, insurance, and climate risk.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I hold a Master of Research in Machine Learning and Big Data from Imperial College London, where I graduated with distinction, and a BSc in Actuarial Science from the London School of Economics and Political Science. At Imperial, I received the Bayforest Technologies Prize for best performance in machine learning.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My research has included using machine learning to map global asset exposure for natural catastrophe risk modelling, investigating climate damage attribution, and studying credit risk. My postgraduate research explored stochastic deep forests to disaggregate national asset totals into high-resolution maps.
+
+Before joining Swiss Re, I worked in quantitative risk at AIG and as a data scientist at Lloyd's of London Syndicate 218 (STARR), applying statistical modelling and machine learning to insurance and financial risk.
+
+I welcome conversations about research, quantitative risk, and opportunities to collaborate.
